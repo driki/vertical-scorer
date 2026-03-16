@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.backends._legacy:_Backend"
+
+[project]
+name = "vertical-scorer"
+version = "0.1.0"
+description = "You're building three things. Two of them don't matter yet. This tells you which."
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.9"
+authors = [{name = "Matt MacDonald"}]
+keywords = ["startup", "prioritization", "product-management", "multi-product"]
+dependencies = ["pyyaml"]
+
+[project.scripts]
+vs = "cli:main"
+
+[project.urls]
+Homepage = "https://github.com/driki/vertical-scorer"

@@ -1,0 +1,35 @@
+# Example: a fintech startup with three product lines
+verticals:
+  - name: payments
+    stage: live            # This one has customers and revenue
+    weight: 1.0
+    revenue_proximity: 1.0
+    keywords:
+      - payment
+      - checkout
+      - billing
+      - transaction
+      - stripe
+      - invoice
+
+  - name: lending
+    stage: pilot           # Running a pilot with 3 customers
+    weight: 0.7
+    revenue_proximity: 0.5
+    keywords:
+      - loan
+      - lending
+      - credit
+      - underwriting
+      - risk
+
+  - name: insurance
+    stage: idea            # Researching, no code yet
+    weight: 0.3
+    revenue_proximity: 0.1
+    keywords:
+      - insurance
+      - policy
+      - premium
+      - claim
+      - actuarial
