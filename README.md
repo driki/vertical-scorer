@@ -138,6 +138,18 @@ focus = s.focus_report()
 # {"message": "Focus on payments (live). Maintain lending.", ...}
 ```
 
+## Origin story
+
+I'm building a public data intelligence platform with five verticals (infrastructure leases, municipal financial signals, insurance rate filings, mineral rights, probate records) all powered by the same AI agent pipeline. Without a scoring system, I kept accidentally spending time on idea-stage verticals while the pilot-stage one -- the one closest to revenue -- sat idle. This tool fixed that.
+
+Every action in the pipeline now gets scored against the verticals it touches. Platform work that feeds all five verticals scores higher than a feature for just one. The result: I stopped guessing and started shipping what matters.
+
+## Author
+
+**Matt MacDonald** -- building public record intelligence infrastructure.
+
+[LinkedIn](https://www.linkedin.com/in/mattmacdonald2/) | [GitHub](https://github.com/driki)
+
 ## License
 
 MIT
